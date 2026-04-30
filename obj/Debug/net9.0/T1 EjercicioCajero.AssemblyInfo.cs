@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("T1 EjercicioCajero")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5cb7c8a38986a0ebdce24120c52055b47b7a89c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8221d23776581377686f283d1865faeb3883e8a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("T1 EjercicioCajero")]
 [assembly: System.Reflection.AssemblyTitleAttribute("T1 EjercicioCajero")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
