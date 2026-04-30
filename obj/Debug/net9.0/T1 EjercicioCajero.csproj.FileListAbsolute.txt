@@ -1,0 +1,15 @@
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\bin\Debug\net9.0\T1 EjercicioCajero.exe
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\bin\Debug\net9.0\T1 EjercicioCajero.deps.json
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\bin\Debug\net9.0\T1 EjercicioCajero.runtimeconfig.json
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\bin\Debug\net9.0\T1 EjercicioCajero.dll
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\bin\Debug\net9.0\T1 EjercicioCajero.pdb
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.AssemblyInfoInputs.cache
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.AssemblyInfo.cs
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.csproj.CoreCompileInputs.cache
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.dll
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\refint\T1 EjercicioCajero.dll
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.pdb
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.genruntimeconfig.cache
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\ref\T1 EjercicioCajero.dll
+C:\Users\Juanr\OneDrive\Desktop\Fundamentos de Algoritmos\T1_EjercicioCajero\T1 EjercicioCajero\obj\Debug\net9.0\T1 EjercicioCajero.sourcelink.json
